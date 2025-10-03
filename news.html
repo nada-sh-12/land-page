@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أخبار العالم - الموقع الإخباري الأول</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <link rel="stylesheet" href="styles/newscss.css">
+</head>
+
+<body>
+    <!-- رأس الصفحة -->
+    <header class="main-header">
+        <div class="container">
+            <div class="row align-items-center py-3">
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="logo">
+                        <i class="fas fa-newspaper"></i>
+                        <span>أخبار</span> العالم
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-4 d-none d-md-block">
+                    <form class="search-form">
+                        <i class="fas fa-search"></i>
+                        <input type="text" class="form-control" placeholder="ابحث عن أخبار...">
+                        <button type="submit" style="display: none;">بحث</button>
+                    </form>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 text-start">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-top">
+            <div class="container">
+                <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#"><i class="fas fa-home"></i> الرئيسية</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="all-news.html">أخبار العالم</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">الشرق الأوسط</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">اقتصاد</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">رياضة</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">تكنولوجيا</a></li>
+                    </ul>
+
+                    <div class="d-md-none mt-3">
+                        <div class="search-form">
+                            <i class="fas fa-search"></i>
+                            <input type="text" class="form-control" placeholder="ابحث عن أخبار...">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news">
+        <div class="container">
+            <div class="breaking-news-ticker">
+                <div class="breaking-label">عاجل</div>
+                <div class="news-ticker">
+                    <span>
+                        <a href="#" style="color: white; text-decoration: none;">زلزال بقوة 6.3 درجة يضرب إندونيسيا</a> | 
+                        <a href="#" style="color: white; text-decoration: none;">ارتفاع عدد ضحايا الحرائق في الجزائر إلى 65 قتيلاً</a> | 
+                        <a href="#" style="color: white; text-decoration: none;">اجتماع طارئ لمجلس الأمن حول الأوضاع في أفغانستان</a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container my-5">
+        <div class="row">
+            <!-- المحتوى الأساسي -->
+            <div class="col-lg-8">
+                <!-- الخبر الرئيسي -->
+                <div class="main-story">
+                    <a href="#">
+                        <img src="upload/11.jpg" alt="خبر رئيسي">
+                    </a>
+                    <div class="main-story-content">
+                        <span class="category-badge world">أخبار العالم</span>
+                        <h2 class="main-story-title">
+                            <a href="#" style="color: white; text-decoration: none;">
+                                قمة دولية في جنيف لمناقشة التغير المناخي وآثاره على الاقتصاد العالمي
+                            </a>
+                        </h2>
+                        <div class="news-card-meta">
+                            <i class="far fa-clock"></i> منذ 3 ساعات |
+                            <i class="far fa-user"></i> أحمد السيد
+                        </div>
+                    </div>
+                </div>
+
+                <!-- أحدث الأخبار -->
+                <div class="daily-section">
+                    <div class="section-header">
+                        <h3 class="section-title">أحدث الأخبار</h3>
+                        <a href="all-news.html" class="view-all">عرض الكل <i class="fas fa-arrow-left"></i></a>
+                    </div>
+
+                    <div class="news-grid">
+                        <div class="news-card">
+                            <a href="#">
+                                <img src="upload/2.jpeg" alt="خبر 1">
+                            </a>
+                            <div class="news-card-content">
+                                <span class="category-badge politics">سياسة</span>
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        اجتماع طارئ لمجلس النواب لمناقشة الأزمة الاقتصادية
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 5 ساعات
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <a href="#">
+                                <img src="upload/5.jpeg" alt="خبر 2">
+                            </a>
+                            <div class="news-card-content">
+                                <span class="category-badge sports">رياضة</span>
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        فوز كبير لمنتخب مصر على نظيره التونسي في كأس العرب
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 7 ساعات
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <a href="#">
+                                <img src="upload/15.jpeg" alt="خبر 3">
+                            </a>
+                            <div class="news-card-content">
+                                <span class="category-badge tech">تكنولوجيا</span>
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        شركة تكنولوجيا عملاقة تعلن عن هاتفها الذكي الجديد
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 9 ساعات
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <a href="#">
+                                <img src="upload/6.jpeg" alt="خبر 4">
+                            </a>
+                            <div class="news-card-content">
+                                <span class="category-badge">منوعات</span>
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        اكتشاف أثري جديد في منطقة الأقصر يعود لعصر الفراعنة
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 11 ساعة
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <a href="#">
+                                <img src=" upload/9.jpeg " alt="خبر 5">
+                            </a>
+                            <div class="news-card-content">
+                                <span class="category-badge">اقتصاد</span>
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        ارتفاع أسعار النفط عالمياً بنسبة 3% خلال تعاملات اليوم
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 13 ساعة
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <a href="#">
+                                <img src=" upload/4.jpeg " alt="خبر 6">
+                            </a>
+                            <div class="news-card-content">
+                                <span class="category-badge">صحة</span>
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        وزارة الصحة تعلن عن حملة تطعيم جديدة ضد الإنفلونزا الموسمية
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 15 ساعة
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- أخبار العالم -->
+                <div class="daily-section">
+                    <div class="section-header">
+                        <h3 class="section-title">أخبار العالم</h3>
+                        <a href="category.html?name=world" class="view-all">عرض الكل <i class="fas fa-arrow-left"></i></a>
+                    </div>
+
+                    <div class="news-grid">
+                        <div class="news-card">
+                            <a href="#">
+                                <img src="  upload/11.jpeg" alt="خبر عالمي 1">
+                            </a>
+                            <div class="news-card-content">
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        الرئيس الأمريكي يعلن عن خطة جديدة للتعافي الاقتصادي
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 4 ساعات
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <a href="#">
+                                <img src="upload/3.jpeg" alt="خبر عالمي 2">
+                            </a>
+                            <div class="news-card-content">
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        الاتحاد الأوروبي يفرض عقوبات جديدة على روسيا
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 6 ساعات
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <a href="#">
+                                <img src=" upload/6.jpeg " alt="خبر عالمي 3">
+                            </a>
+                            <div class="news-card-content">
+                                <h4 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        اليونسكو تدرج موقعاً تاريخياً جديداً في قائمة التراث العالمي
+                                    </a>
+                                </h4>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 8 ساعات
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الشريط الجانبي -->
+            <div class="col-lg-4">
+                <!-- أكثر الأخبار قراءة -->
+                <div class="sidebar-widget">
+                    <h4 class="widget-title">الأكثر قراءة</h4>
+
+                    <div class="popular-news-item">
+                        <a href="#">
+                            <img src="" alt="خبر شعبي 1" class="popular-news-img">
+                        </a>
+                        <div>
+                            <h5 class="popular-news-title">
+                                <a href="#" style="color: inherit; text-decoration: none;">
+                                    تعرف على تفاصيل الصفقة التجارية بين مصر وتركيا
+                                </a>
+                            </h5>
+                            <div class="news-card-meta">مشاهدات: 45,321</div>
+                        </div>
+                    </div>
+
+                    <div class="popular-news-item">
+                        <a href="#">
+                            <img src="" alt="خبر شعبي 2" class="popular-news-img">
+                        </a>
+                        <div>
+                            <h5 class="popular-news-title">
+                                <a href="#" style="color: inherit; text-decoration: none;">
+                                    أسعار الذهب تشهد انخفاضاً كبيراً في الأسواق العالمية
+                                </a>
+                            </h5>
+                            <div class="news-card-meta">مشاهدات: 38,765</div>
+                        </div>
+                    </div>
+
+                    <div class="popular-news-item">
+                        <a href="#">
+                            <img src="" alt="خبر شعبي 3" class="popular-news-img">
+                        </a>
+                        <div>
+                            <h5 class="popular-news-title">
+                                <a href="#" style="color: inherit; text-decoration: none;">
+                                    اكتشاف دواء جديد لعلاج مرضى السكري
+                                </a>
+                            </h5>
+                            <div class="news-card-meta">مشاهدات: 35,122</div>
+                        </div>
+                    </div>
+
+                    <div class="popular-news-item">
+                        <a href="#">
+                            <img src="" alt="خبر شعبي 4" class="popular-news-img">
+                        </a>
+                        <div>
+                            <h5 class="popular-news-title">
+                                <a href="#" style="color: inherit; text-decoration: none;">
+                                    توقعات أحوال الطقس خلال الأسبوع المقبل
+                                </a>
+                            </h5>
+                            <div class="news-card-meta">مشاهدات: 29,876</div>
+                        </div>
+                    </div>
+
+                    <div class="popular-news-item">
+                        <a href="#">
+                            <img src="" alt="خبر شعبي 5" class="popular-news-img">
+                        </a>
+                        <div>
+                            <h5 class="popular-news-title">
+                                <a href="#" style="color: inherit; text-decoration: none;">
+                                    تعرف على مواعيد مباريات اليوم في البطولات العربية
+                                </a>
+                            </h5>
+                            <div class="news-card-meta">مشاهدات: 27,543</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- أخبار عاجلة -->
+                <div class="sidebar-widget">
+                    <h4 class="widget-title">أخبار عاجلة</h4>
+
+                    <div class="urgent-news">
+                        <div class="news-card mb-3">
+                            <div class="news-card-content">
+                                <h5 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        زلزال بقوة 5.4 درجة يضرب جنوب إيران
+                                    </a>
+                                </h5>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 15 دقيقة
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card mb-3">
+                            <div class="news-card-content">
+                                <h5 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        عاصفة ترابية شديدة تضرب منطقة الخليج العربي
+                                    </a>
+                                </h5>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ 35 دقيقة
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <div class="news-card-content">
+                                <h5 class="news-card-title">
+                                    <a href="#" style="color: inherit; text-decoration: none;">
+                                        انطلاق قمة دولية في الرياض حول أمن الطاقة
+                                    </a>
+                                </h5>
+                                <div class="news-card-meta">
+                                    <i class="far fa-clock"></i> منذ ساعة واحدة
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إعلان -->
+                <div class="sidebar-widget text-center">
+                    <h4 class="widget-title">إعلان</h4>
+                    <div class="ad-placeholder" style="background-color: #f0f0f0; padding: 60px 20px; border-radius: 8px;">
+                        <a href="https://example.com" target="_blank">
+                            <img src=" upload/33.jpg" alt="إعلان" style="width:100%;">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">عن الموقع</h5>
+                    <p>موقع أخبار العالم يقدم أحدث الأخبار المحلية والعالمية على مدار الساعة، تغطي السياسة، الاقتصاد، الرياضة، والتكنولوجيا.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+               
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">النشرة البريدية</h5>
+                    <p>اشترك في نشرتنا البريدية لتصلك آخر الأخبار مباشرة إلى بريدك الإلكتروني</p>
+                    <div class="subscribe-form">
+                        <form>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control" placeholder="بريدك الإلكتروني" required>
+                                <button class="btn btn-primary" type="submit">اشترك</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>© 2025 أخبار العالم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/newsjs.js">
+    </script>
+</body>
+
+</html>
